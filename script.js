@@ -1,5 +1,3 @@
-// Kantin Yuk — konfigurasi tautan landing page
-// Ganti LINK_FORM dengan URL Google Form milik kelompok.
 const LINK_FIGMA = "https://www.figma.com/design/siBwFXRnPqyEi5Z8GEjx3e";
 const LINK_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdv6S_qO-UptVMO9Q7h6dqplfe3o4MKOWLF8ZOdbDkj4AYCrA/viewform";
 
@@ -11,6 +9,17 @@ const links = {
 document.querySelectorAll("[data-link]").forEach((anchor) => {
   const key = anchor.dataset.link;
   const url = links[key];
+
+  if (typeof url === "string" && /^https?:\/\//i.test(url)) {
+    anchor.href = url;
+  } else {
+    anchor.href = "#";
+    anchor.addEventListener("click", (event) => {
+      event.preventDefault();
+      const label = key === "form" ? "Google Form" : "Figma";
+      alert(`Tautan ${label} belum diatur. Buka file script.js, lalu isi URL ${label} yang benar.`);
+    });
+  }
 });
 
 // Navigasi mobile
