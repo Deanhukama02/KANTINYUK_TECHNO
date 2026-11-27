@@ -11,17 +11,6 @@ const links = {
 document.querySelectorAll("[data-link]").forEach((anchor) => {
   const key = anchor.dataset.link;
   const url = links[key];
-
-  if (typeof url === "string" && /^https?:\/\//i.test(url)) {
-    anchor.href = url;
-  } else {
-    anchor.href = "#";
-    anchor.addEventListener("click", (event) => {
-      event.preventDefault();
-      const label = key === "form" ? "Google Form" : "Figma";
-      alert(`Tautan ${label} belum diatur. Buka file script.js, lalu isi URL ${label} yang benar.`);
-    });
-  }
 });
 
 // Navigasi mobile
