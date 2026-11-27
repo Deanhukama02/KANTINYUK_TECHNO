@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#006199">
+  <meta name="description" content="Kantin Yuk memudahkan pemesanan makanan dan minuman langsung dari meja melalui QR Code.">
+  <title>Kantin Yuk — Makan Enak, Tanpa Antre</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Kantin Yuk, beranda">kantin yuk<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#preview">Preview</a>
+        <a class="nav-cta" data-link="figma" href="#" target="_blank" rel="noopener noreferrer">Coba Prototype <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Pemesanan kantin dalam satu genggaman</div>
+          <h1>Makan enak,<br><span>tanpa antre.</span></h1>
+          <p class="hero-description">
+            Scan QR di meja, pilih makanan favorit, lakukan pembayaran, lalu pantau pesanan langsung dari ponsel. Lebih praktis untuk pelanggan, lebih tertata untuk penjual.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" data-link="figma" href="#" target="_blank" rel="noopener noreferrer">
+              Coba Prototype <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" data-link="form" href="#" target="_blank" rel="noopener noreferrer">
+              Berikan Feedback
+            </a>
+          </div>
+
+          <div class="hero-points">
+            <div><span class="point-check">✓</span> Scan QR meja</div>
+            <div><span class="point-check">✓</span> Menu digital</div>
+            <div><span class="point-check">✓</span> Pantau pesanan</div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Ilustrasi tampilan aplikasi Kantin Yuk">
+          <div class="visual-glow"></div>
+          <div class="floating-label floating-table">
+            <span class="status-dot"></span>
+            <span><b>Meja A-12</b><small>Berhasil terhubung</small></span>
+          </div>
+
+          <div class="phone-shell">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>9:41</span><span>●●●  ▰</span></div>
+              <div class="app-topline">
+                <div>
+                  <div class="app-wordmark">kantin yuk<span>.</span></div>
+                  <small>Selamat siang, Rani</small>
+                </div>
+                <div class="cart-button" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M3 4h2l2.3 11.1a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+                </div>
+              </div>
+
+              <div class="table-chip">
+                <span class="pin-icon">⌖</span>
+                <span><b>Kantin Kampus</b><small>Meja A-12 · Terhubung</small></span>
+                <span class="connected-check">✓</span>
+              </div>
+
+              <div class="search-mock">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+                Cari makanan atau minuman
+              </div>
+
+              <div class="category-row">
+                <span class="category active">Semua</span>
+                <span class="category">Makanan</span>
+                <span class="category">Minuman</span>
+              </div>
+
+              <div class="phone-section-title">Menu populer <span>Lihat semua</span></div>
+
+              <div class="mini-menu-card">
+                <img src="assets/rice-bowl.svg" alt="">
+                <div class="mini-menu-info"><b>Nasi Ayam</b><small>Ayam crispy · sambal matah</small><strong>Rp24.000</strong></div>
+                <span class="mini-add">+</span>
+              </div>
+              <div class="mini-menu-card">
+                <img src="assets/iced-drink.svg" alt="">
+                <div class="mini-menu-info"><b>Es Kopi Susu</b><small>Kopi · gula aren</small><strong>Rp15.000</strong></div>
+                <span class="mini-add">+</span>
+              </div>
+
+              <div class="phone-bottom-nav">
+                <span class="selected"><i>⌂</i>Beranda</span>
+                <span><i>▤</i>Pesanan</span>
+                <span><i>♡</i>Favorit</span>
+                <span><i>○</i>Profil</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-label floating-order">
+            <span class="order-icon">✓</span>
+            <span><b>Pesanan terpantau</b><small>Update status lebih mudah</small></span>
+          </div>
+          <div class="decor decor-yellow"></div>
+          <div class="decor decor-blue"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem-section section-soft" id="masalah">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="section-kicker">Kenali masalahnya</span>
+          <h2>Waktu istirahat terlalu berharga<br>untuk dihabiskan mengantre.</h2>
+          <p>Aktivitas sederhana di kantin bisa menjadi kurang praktis ketika semua proses masih dilakukan secara manual.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="info-card">
+            <div class="card-icon icon-sky">↗</div>
+            <h3>Antrean panjang</h3>
+            <p>Memesan dan membayar saat jam istirahat membuat waktu makan terbuang.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon icon-yellow">⌕</div>
+            <h3>Sulit cek menu</h3>
+            <p>Pelanggan harus mendatangi penjual satu per satu untuk melihat menu dan harga.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon icon-gold">≡</div>
+            <h3>Pesanan manual</h3>
+            <p>Pencatatan manual berisiko menimbulkan kesalahan dan pesanan tertukar.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon icon-blue">◷</div>
+            <h3>Status tidak jelas</h3>
+            <p>Pelanggan perlu bertanya langsung untuk mengetahui perkembangan pesanannya.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="tentang">
+      <div class="wrap about-grid">
+        <div class="about-visual">
+          <div class="about-art-card">
+            <div class="about-art-top"><span class="tiny-dot"></span> Pilihan hari ini</div>
+            <div class="about-food-art">
+              <img src="assets/rice-bowl.svg" alt="Ilustrasi semangkuk makanan">
+              <img src="assets/iced-drink.svg" alt="Ilustrasi minuman dingin">
+            </div>
+            <div class="about-art-caption">
+              <b>Menu favoritmu,</b>
+              <span>lebih mudah ditemukan.</span>
+            </div>
+          </div>
+          <div class="about-note"><span>01</span> Satu alur pemesanan</div>
+        </div>
+
+        <div class="about-copy">
+          <span class="section-kicker">Tentang Kantin Yuk</span>
+          <h2>Semua kebutuhan pesan makanan, <span>dalam satu alur.</span></h2>
+          <p>
+            Kantin Yuk adalah konsep aplikasi pemesanan makanan dan minuman berbasis QR Code. Pelanggan cukup memindai QR di meja untuk terhubung dengan lokasi, melihat menu beserta harga, memilih pesanan, dan menyelesaikan pembayaran.
+          </p>
+          <p>
+            Setelah checkout, pesanan diteruskan kepada penjual dengan informasi meja. Pelanggan juga dapat melihat status pesanan tanpa harus bolak-balik bertanya.
+          </p>
+          <a class="text-link" href="#fitur">Kenali fitur Kantin Yuk <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section section-soft" id="fitur">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="section-kicker">Fitur utama</span>
+          <h2>Dirancang untuk pengalaman<br>pesan yang lebih sederhana.</h2>
+          <p>Mulai dari memindai QR hingga mengetahui pesanan siap diantar.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon feature-blue">
+              <svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 8h8v8H8z"/></svg>
+            </div>
+            <h3>Scan QR Meja</h3>
+            <p>Hubungkan pesanan dengan meja tempat pelanggan duduk.</p>
+            <span class="feature-number">01</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon feature-yellow">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>
+            </div>
+            <h3>Menu Digital</h3>
+            <p>Lihat foto, nama, deskripsi, dan harga menu dengan praktis.</p>
+            <span class="feature-number">02</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon feature-gold">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16l-1.5 14h-13L4 5zM8 5a4 4 0 0 1 8 0M8 10v.01M16 10v.01"/></svg>
+            </div>
+            <h3>Keranjang & Checkout</h3>
+            <p>Atur jumlah, tambahkan catatan, dan periksa pesanan sebelum membayar.</p>
+            <span class="feature-number">03</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon feature-sky">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+            </div>
+            <h3>Pembayaran Digital</h3>
+            <p>Pilihan pembayaran praktis, termasuk simulasi pembayaran QRIS pada prototype.</p>
+            <span class="feature-number">04</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon feature-blue">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Pelacakan Pesanan</h3>
+            <p>Ketahui tahapan pesanan: diterima, sedang disiapkan, hingga siap diantar.</p>
+            <span class="feature-number">05</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section" id="cara-kerja">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="section-kicker">Cara kerja</span>
+          <h2>Lima langkah. Tidak perlu antre.</h2>
+          <p>Alur pemesanan dibuat ringkas agar pelanggan bisa fokus menikmati waktu istirahat.</p>
+        </div>
+
+        <ol class="step-list">
+          <li><span class="step-index">01</span><div><b>Scan QR meja</b><p>Pindai kode QR yang tersedia di meja kantin.</p></div></li>
+          <li><span class="step-index">02</span><div><b>Pilih menu</b><p>Jelajahi menu digital, lihat detail, lalu masukkan ke keranjang.</p></div></li>
+          <li><span class="step-index">03</span><div><b>Checkout</b><p>Periksa pesanan dan pastikan nomor meja sudah sesuai.</p></div></li>
+          <li><span class="step-index">04</span><div><b>Lakukan pembayaran</b><p>Pilih metode pembayaran yang tersedia pada prototype.</p></div></li>
+          <li><span class="step-index">05</span><div><b>Pantau pesanan</b><p>Lihat status pesanan sampai siap diantar ke meja.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="preview-section section-soft" id="preview">
+      <div class="wrap preview-grid">
+        <div class="preview-copy">
+          <span class="section-kicker">Jelajahi prototype</span>
+          <h2>Lihat langsung pengalaman menggunakan <span>Kantin Yuk.</span></h2>
+          <p>Coba alur interaktif mulai dari masuk aplikasi, scan QR meja, memilih menu, checkout, pembayaran, hingga pelacakan pesanan.</p>
+          <a class="button button-primary" data-link="figma" href="#" target="_blank" rel="noopener noreferrer">Buka Prototype Figma <span>↗</span></a>
+          <small class="prototype-note">Prototype ini merupakan simulasi antarmuka untuk demonstrasi.</small>
+        </div>
+
+        <div class="preview-device-wrap">
+          <div class="preview-device">
+            <div class="preview-device-top"></div>
+            <div class="preview-device-screen">
+              <div class="preview-status"><span>9:41</span><span>●●● ▰</span></div>
+              <div class="preview-brand">kantin yuk<span>.</span></div>
+              <div class="tracking-label">PESANAN #KY-0827</div>
+              <h3>Pesanan sedang disiapkan</h3>
+              <p>Meja A-12 · Kantin Kampus</p>
+              <div class="progress-line"><span></span><span></span><span></span></div>
+              <div class="tracking-step done"><i>✓</i><div><b>Pesanan diterima</b><small>Pembayaran terkonfirmasi</small></div></div>
+              <div class="tracking-step current"><i>2</i><div><b>Sedang disiapkan</b><small>Estimasi sekitar 8 menit</small></div></div>
+              <div class="tracking-step pending"><i>3</i><div><b>Siap diantar</b><small>Pesanan menuju meja kamu</small></div></div>
+              <div class="eta-card"><span>Perkiraan waktu</span><b>± 8 menit</b></div>
+            </div>
+          </div>
+          <div class="preview-sticker">Pesananmu<br><b>terpantau.</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback-section" id="feedback">
+      <div class="wrap feedback-inner">
+        <div>
+          <span class="section-kicker section-kicker-light">Bantu kami berkembang</span>
+          <h2>Sudah mencoba Kantin Yuk?</h2>
+          <p>Coba prototype-nya, lalu bagikan pendapatmu melalui formulir feedback. Masukanmu membantu kami menyempurnakan pengalaman pemesanan.</p>
+        </div>
+        <div class="feedback-actions">
+          <a class="button button-light" data-link="figma" href="#" target="_blank" rel="noopener noreferrer">1. Coba Prototype <span>↗</span></a>
+          <a class="button button-outline-light" data-link="form" href="#" target="_blank" rel="noopener noreferrer">2. Isi Google Form <span>↗</span></a>
+          <small>Formulir feedback dapat dibuka setelah tautan Google Form ditambahkan.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontak">
+    <div class="wrap footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#beranda">kantin yuk<span>.</span></a>
+        <p>Makan enak, tanpa antre.<br>Pemesanan kantin lebih praktis dari meja.</p>
+      </div>
+      <div class="footer-links">
+        <b>Jelajahi</b>
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+      </div>
+      <div class="footer-links">
+        <b>Prototype</b>
+        <a data-link="figma" href="#" target="_blank" rel="noopener noreferrer">Figma</a>
+        <a data-link="form" href="#" target="_blank" rel="noopener noreferrer">Google Form</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Kantin Yuk · Proyek Design Sprint</span>
+      <span>Dibuat untuk pengalaman kantin yang lebih praktis.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
